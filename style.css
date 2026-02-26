@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    margin: 0; padding: 0;
+}
+
+body {
+    background-color: #000; /* Boshlang'ich qora fon */
+    transition: background-color 1.5s ease; /* Rang silliq o'zgarishi uchun */
+    color: white;
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    width: 100%;
+    max-width: 500px;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.top-balance {
+    padding-top: 50px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.page { display: none; flex: 1; flex-direction: column; padding: 20px; }
+.active { display: flex; }
+
+.clicker-area { flex: 1; display: flex; align-items: center; justify-content: center; }
+#coin-btn { width: 75vw; max-width: 300px; transition: transform 0.05s; }
+
+.energy-section { padding-bottom: 110px; text-align: center; }
+.energy-text-row { font-size: 18px; font-weight: bold; margin-bottom: 8px; }
+.energy-bar-bg { width: 80%; height: 14px; background: #1c1c1c; border-radius: 20px; margin: 0 auto; border: 1px solid #333; overflow: hidden; }
+.energy-bar-fill { height: 100%; width: 100%; background: linear-gradient(90deg, #f39c12, #f1c40f); border-radius: 20px; }
+
+.main-button {
+    background: linear-gradient(180deg, #ffcf33 0%, #ff9900 100%);
+    color: black; border: none; padding: 15px; border-radius: 12px;
+    font-weight: bold; font-size: 16px; width: 100%; cursor: pointer;
+}
+
+.card { background: #111; border: 1px solid #222; padding: 15px; border-radius: 15px; margin-bottom: 15px; }
+.section-title { margin: 20px 0; font-size: 28px; }
+
+.navbar {
+    position: absolute; bottom: 0; width: 100%; height: 85px;
+    background: #000; border-top: 1px solid #222;
+    display: flex; justify-content: space-around; align-items: center; padding-bottom: 15px;
+}
+
+.nav-item { display: flex; flex-direction: column; align-items: center; color: #555; font-size: 12px; cursor: pointer; }
+.nav-item.active { color: #fff; }
+.nav-item .icon { font-size: 24px; margin-bottom: 4px; }
+
+.floating-text {
+    position: absolute; color: #fff; font-size: 32px; font-weight: bold;
+    pointer-events: none; animation: floatUp 0.7s ease-out forwards; z-index: 1000;
+}
+
+@keyframes floatUp {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-120px); }
+}

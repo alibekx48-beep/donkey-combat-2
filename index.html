@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Donkey Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <section id="home" class="page active">
+            <div class="top-balance">
+                <div id="balance">5000</div>
+            </div>
+
+            <div class="clicker-area">
+                <img src="/pngtree-cartoon-angry-donkey-vector-png-image_21444125-removebg-preview.png" id="coin-btn" draggable="false">
+            </div>
+
+            <div class="energy-section">
+                <div class="energy-text-row">
+                    <span>⚡ <span id="energy-text">1000</span> / 1000</span>
+                </div>
+                <div class="energy-bar-bg">
+                    <div id="energy-bar" class="energy-bar-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="boost" class="page">
+            <h2 class="section-title">#boost</h2>
+            <div class="menu-list">
+                <div class="card">
+                    <div class="card-info">
+                        <h3>Tap Boost (x2)</h3>
+                        <p>500 token</p>
+                    </div>
+                    <button class="main-button" onclick="buyTapBoost()">Sotib olish</button>
+                </div>
+                <div class="card">
+                    <div class="card-info">
+                        <h3>Autoclicker (Lv <span id="ac-level">0</span>)</h3>
+                        <p id="ac-price">5000</p>
+                    </div>
+                    <button class="main-button" onclick="upgradeAutoclicker()">Sotib olish</button>
+                </div>
+            </div>
+        </section>
+
+        <nav class="navbar">
+            <div class="nav-item active" onclick="showPage('home')">
+                <div class="icon">🏠</div>
+                <span>Home</span>
+            </div>
+            <div class="nav-item" onclick="showPage('boost')">
+                <div class="icon">🚀</div>
+                <span>Boost</span>
+            </div>
+            <div class="nav-item">
+                <div class="icon">👥</div>
+                <span>Friends</span>
+            </div>
+            <div class="nav-item">
+                <div class="icon">💰</div>
+                <span>Earn</span>
+            </div>
+            <div class="nav-item">
+                <div class="icon">⚙️</div>
+                <span>Settings</span>
+            </div>
+        </nav>
+    </div>
+
+    <section id="friends" class="page">
+    <h2 class="section-title">Do'stlarni taklif qiling</h2>
+    <div class="card">
+        <p>Har bir do'stingiz uchun 5000 token oling!</p>
+        <button class="main-button" onclick="alert('Link nusxalandi!')">Do'stni chaqirish</button>
+    </div>
+</section>
+
+<section id="earn" class="page">
+    <h2 class="section-title">Vazifalar</h2>
+    <div class="card">
+        <p>Telegram kanalga a'zo bo'ling</p>
+        <button class="main-button" onclick="completeTask(1000)">+1000 olish</button>
+    </div>
+</section>
+
+<section id="settings" class="page">
+    <h2 class="section-title">Sozlamalar</h2>
+    <div class="card">
+        <p>Ovozlar: YOQILGAN</p>
+        <button class="main-button">O'zgartirish</button>
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
